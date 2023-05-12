@@ -7,3 +7,7 @@ This project would require at least 1 piezoelectric speaker, an Arduino, as well
 
 A video demonstration is available by clicking the image here:
 [![Video Demo Musical Marbles](https://img.youtube.com/vi/AQoLk3l37is/maxresdefault.jpg)](https://youtu.be/AQoLk3l37is)
+
+Or at this link:
+
+https://youtu.be/AQoLk3l37is
